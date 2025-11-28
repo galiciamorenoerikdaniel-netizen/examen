@@ -1,0 +1,41 @@
+[
+  {
+    "name": "user",
+    "fields": [
+      {
+        "name": "Email",
+        "type": "text",
+        "description": "User email address",
+        "options": null
+      },
+      {
+        "name": "Password",
+        "type": "text",
+        "description": "User password",
+        "options": null
+      },
+      {
+        "name": "Name",
+        "type": "text",
+        "description": "User full name",
+        "options": null
+      },
+      {
+        "name": "Role",
+        "type": "text",
+        "description": "User role",
+        "options": [
+          "superuser",
+          "admin",
+          "user"
+        ]
+      },
+      {
+        "name": "Photo",
+        "type": "text",
+        "description": "User photo URL",
+        "options": null
+      }
+    ]
+  }
+]
